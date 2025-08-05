@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="HMBank.Entity">
+      <HintPath>..\HMBank.Entity\bin\Debug\net8.0\HMBank.Entity.dll</HintPath>
+    </Reference>
+    <Reference Include="HMBank.Exception">
+      <HintPath>..\HMBank.Exception\bin\Debug\net8.0\HMBank.Exception.dll</HintPath>
+    </Reference>
+    <Reference Include="HMBank.util">
+      <HintPath>..\HMBank.util\bin\Debug\net8.0\HMBank.util.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

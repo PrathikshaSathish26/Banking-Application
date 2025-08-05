@@ -1,0 +1,12 @@
+C:\Users\hp\source\repos\HMBank.util\bin\Debug\net8.0\HMBank.util.deps.json
+C:\Users\hp\source\repos\HMBank.util\bin\Debug\net8.0\HMBank.util.dll
+C:\Users\hp\source\repos\HMBank.util\bin\Debug\net8.0\HMBank.util.pdb
+C:\Users\hp\source\repos\HMBank.util\obj\Debug\net8.0\HMBank.util.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\HMBank.util\obj\Debug\net8.0\HMBank.util.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\HMBank.util\obj\Debug\net8.0\HMBank.util.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\HMBank.util\obj\Debug\net8.0\HMBank.util.AssemblyInfo.cs
+C:\Users\hp\source\repos\HMBank.util\obj\Debug\net8.0\HMBank.util.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\HMBank.util\obj\Debug\net8.0\HMBank.util.dll
+C:\Users\hp\source\repos\HMBank.util\obj\Debug\net8.0\refint\HMBank.util.dll
+C:\Users\hp\source\repos\HMBank.util\obj\Debug\net8.0\HMBank.util.pdb
+C:\Users\hp\source\repos\HMBank.util\obj\Debug\net8.0\ref\HMBank.util.dll
